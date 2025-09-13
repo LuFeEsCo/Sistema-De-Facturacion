@@ -1,0 +1,255 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|c:\\users\\i5\\source\\repos\\pantalla_sistema_facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|c:\\users\\i5\\source\\repos\\pantalla_sistema_facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|c:\\users\\i5\\source\\repos\\pantalla_sistema_facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\frmeditarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\frmeditarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|c:\\users\\i5\\source\\repos\\pantalla_sistema_facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\frmlistaclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\frmlistaclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|c:\\users\\i5\\source\\repos\\pantalla_sistema_facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|c:\\users\\i5\\source\\repos\\pantalla_sistema_facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\frmeditarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\frmeditarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|c:\\users\\i5\\source\\repos\\pantalla_sistema_facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\frmlistaclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\frmlistaclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|c:\\users\\i5\\source\\repos\\pantalla_sistema_facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|c:\\users\\i5\\source\\repos\\pantalla_sistema_facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\frmseguridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\frmseguridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|c:\\users\\i5\\source\\repos\\pantalla_sistema_facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\frmseguridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\frmseguridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|c:\\users\\i5\\source\\repos\\pantalla_sistema_facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\frmlistaclientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\frmlistaclientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\pantalla_sistema_facturaci\u00F2n\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1B3EB3D-BAF6-4D54-9028-E442FBF4D652}|Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n.csproj|solutionrelative:pantalla_sistema_facturaci\u00F2n\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmEditarCliente.cs",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmEditarCliente.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\frmEditarCliente.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmEditarCliente.cs",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\frmEditarCliente.cs",
+              "ViewState": "AQIAAFMAAAAAAAAAAAAYwBcAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T01:18:59.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmEditarCliente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmEditarCliente.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\frmEditarCliente.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmEditarCliente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\frmEditarCliente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T01:10:39.851Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Frmprincipal.cs",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\Frmprincipal.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\Frmprincipal.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\Frmprincipal.cs",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\Frmprincipal.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAA5wDEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T01:07:24.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmProductos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmProductos.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\frmProductos.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmProductos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\frmProductos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T00:37:21.343Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmProductos.cs",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmProductos.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\frmProductos.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmProductos.cs",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\frmProductos.cs",
+              "ViewState": "AQIAAJ8AAAAAAAAAAAAmwDAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T00:47:06.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\Conexion.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\Conexion.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\Conexion.cs",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\Conexion.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T00:58:18.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmListaClientes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmListaClientes.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\frmListaClientes.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmListaClientes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\frmListaClientes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T01:10:41.934Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmListaClientes.cs",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmListaClientes.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\frmListaClientes.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmListaClientes.cs",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\frmListaClientes.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAA1wBUAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T01:17:33.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Frmprincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\Frmprincipal.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\Frmprincipal.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\Frmprincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\Frmprincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T01:07:15.46Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmSeguridad.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmSeguridad.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\frmSeguridad.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmSeguridad.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\frmSeguridad.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T00:36:02.13Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmSeguridad.cs",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmSeguridad.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\frmSeguridad.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmSeguridad.cs",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\frmSeguridad.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAADgvzgAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T00:39:42.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Frmlogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\Frmlogin.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\Frmlogin.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\Frmlogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\Frmlogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T22:24:57.705Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmListaClientes.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmListaClientes.Designer.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\frmListaClientes.Designer.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\frmListaClientes.Designer.cs",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\frmListaClientes.Designer.cs",
+              "ViewState": "AQIAAE4AAAAAAAAAAAAowFUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T00:22:03.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\Program.cs",
+              "RelativeDocumentMoniker": "Pantalla_sistema_Facturaci\u00F2n\\Program.cs",
+              "ToolTip": "C:\\Users\\i5\\source\\repos\\Pantalla_sistema_Facturaci\u00F2n\\Pantalla_sistema_Facturaci\u00F2n\\Program.cs",
+              "RelativeToolTip": "Pantalla_sistema_Facturaci\u00F2n\\Program.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAA7wBYAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T23:20:31.353Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

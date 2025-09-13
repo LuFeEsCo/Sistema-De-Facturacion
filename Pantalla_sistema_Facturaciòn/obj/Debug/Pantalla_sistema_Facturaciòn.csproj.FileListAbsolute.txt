@@ -1,0 +1,17 @@
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\bin\Debug\Pantalla_sistema_Facturaciòn.exe.config
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\bin\Debug\Pantalla_sistema_Facturaciòn.exe
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\bin\Debug\Pantalla_sistema_Facturaciòn.pdb
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\bin\Debug\MaterialSkin.dll
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla_sistema_Facturaciòn.csproj.AssemblyReference.cache
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla_sistema_Facturaciòn.Frmlogin.resources
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla_sistema_Facturaciòn.Properties.Resources.resources
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla_sistema_Facturaciòn.csproj.GenerateResource.cache
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla_sistema_Facturaciòn.csproj.CoreCompileInputs.cache
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla.5DA12A84.Up2Date
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla_sistema_Facturaciòn.exe
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla_sistema_Facturaciòn.pdb
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla_sistema_Facturaciòn.Frmprincipal.resources
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla_sistema_Facturaciòn.frmEditarCliente.resources
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla_sistema_Facturaciòn.frmListaClientes.resources
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla_sistema_Facturaciòn.frmProductos.resources
+C:\Users\i5\source\repos\Pantalla_sistema_Facturaciòn\Pantalla_sistema_Facturaciòn\obj\Debug\Pantalla_sistema_Facturaciòn.frmSeguridad.resources
